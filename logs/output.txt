@@ -1,0 +1,24 @@
+    Finished `release` profile [optimized] target(s) in 0.20s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.08s
+     Running unittests src/lib.rs (/6892099c9a4be35629c49e8c/target/debug/deps/workspace-51ba4ba41e55366b)
+
+Found a 'test' script in the Anchor.toml. Running it as a test suite!
+
+Running test suite: "/6892099c9a4be35629c49e8c/Anchor.toml"
+
+yarn run v1.22.22
+$ /6892099c9a4be35629c49e8c/node_modules/.bin/ts-mocha -p ./tsconfig.json -t 1000000 'tests/**/*.ts'
+
+
+  Simple Messaging dApp
+    ✔ Initialize Config (423ms)
+    ✔ Send first message - Hello World! (422ms)
+    ✔ Send second message from different user (417ms)
+    ✔ Update message by sender (416ms)
+    ✔ Fail to send empty message
+    ✔ Fail to update message by non-sender
+
+
+  6 passing (3s)
+
+Done in 3.76s.
